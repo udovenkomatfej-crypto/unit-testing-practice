@@ -334,5 +334,34 @@ Vasta pärast praktilise töö tegemist järgmistele küsimustele:
 8. Milleks kasutatakse `expect()` ja `.toBe()`?
 9. Mida tähendab testitulemus `PASS`?
 10. Miks on kasulik kirjutada teste enne või pärast funktsiooni muutmist?
+1. Mis on JavaScript?
+JavaScript on programmeerimiskeel, mida kasutatakse algselt veebilehtede interaktiivsuse loomiseks. Tänapäeval saab seda kasutada ka serveris, mobiilirakendustes ja muudes programmides.
+
+2. Milleks kasutatakse Node.js-i?
+Node.js võimaldab käivitada JavaScripti programme väljaspool veebilehitsejat, näiteks arvuti terminalis või serveris. Selle abil saab teha ka tööriistu, näiteks käivitada Jest-i teste.
+
+3. Mis on funktsioon?
+Funktsioon on koodilõik, mis täidab kindla ülesande. See võtab vastu sisendid (parameetrid), töötleb neid ja tagastab tulemuse. Näiteks add(a, b) liidab kaks arvu.
+
+4. Mis on funktsiooni nimi ja mis on funktsiooni väljakutse?
+Funktsiooni nimi on nimetus, mille järgi funktsiooni tuntakse (näiteks add koodis function add(a, b) { return a + b; }). Funktsiooni väljakutse on selle käivitamine konkreetsete sisenditega, näiteks add(2, 3), mille tulemus on 5.
+
+5. Mis on ühiktestimine?
+Ühiktestimine on tarkvara testimise viis, kus kontrollitakse programmi väikseid iseseisvaid osi (nt üksikuid funktsioone) eraldi, et veenduda, et need annavad õige tulemuse.
+
+6. Mis on Jest?
+Jest on JavaScripti testimisraamistik. Selle abil kirjutatakse ja käivitatakse automaatseid teste ning näeb tulemusi (PASS või FAIL).
+
+7. Milleks kasutatakse test() käsku?
+Käsuga test() luuakse üks test. See saab kaks osa: testi nimi (kirjeldus) ja funktsioon, mis sisaldab kontrolli. Näiteks test('Liitmine: 2 + 3 = 5', () => { ... });.
+
+8. Milleks kasutatakse expect() ja .toBe()?
+expect() võtab kontrollitava väärtuse, näiteks funktsiooni tulemuse. .toBe() kontrollib, kas see väärtus on täpselt võrdne oodatud tulemusega. Näiteks expect(add(2, 3)).toBe(5) kontrollib, kas add(2, 3) tagastab täpselt 5.
+
+9. Mida tähendab testitulemus PASS?
+PASS tähendab, et test läbis kontrolli: funktsiooni tegelik tulemus oli sama mis oodatud tulemus.
+
+10. Miks on kasulik kirjutada teste enne või pärast funktsiooni muutmist?
+Testid aitavad kiiresti kontrollida, kas funktsioon töötab õigesti. Kui testid on kirjutatud enne muutmist, näed pärast muudatust kohe, kas midagi läks katki. Kui testid kirjutada pärast, saab veenduda, et uus kood töötab ootuspäraselt ja et vead (nagu getDiscount valem 0.5 vs 0.9) leitakse üles ning parandatakse enne, kui need probleeme tekitavad.
 
 **Pea meeles:** JavaScript on programmeerimiskeel, funktsioon on kontrollitav programmi osa, ühiktestimine on selle osa kontrollimine ning Jest on tööriist, millega teste käivitame.
